@@ -5,279 +5,243 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Derick's Boat Tours</title>
-<meta name="description" content="Private Christmas lights boat tours on Lake Austin. A new Centurion boat for your group of up to 13, departing every 30 minutes from 5:30 to 9:30 PM near Mozart's Coffee. $500 per group.">
-<meta property="og:title" content="Christmas Lights on Lake Austin | Derick's Boat Tours">
-<meta property="og:description" content="Your own boat for up to 13 people. $500 per group. Departures every 30 minutes, 5:30 to 9:30 PM.">
+<meta name="description" content="Christmas lights boat tours on Lake Austin. Your own boat for up to 13 people, $500 per group, leaving every 30 minutes from 5:30 to 9:30 PM near Mozart's Coffee.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a warm, inviting holiday evening out on the lake
-   IDEA a lakeside marina sign and a boarding pass: painted name board, string lights, ticket stub
-   PICTURE night scene of Lake Austin: limestone hills, lit waterfront homes mirrored in the water, a wake boat with a string of bulbs
-   COLOUR deep lake-pine night #0d2421 ground, warm bulb white #ffe9b0, holiday red #e2493b, frosty water blue #7fc4d4
-   TYPE DM Serif Display for sign lettering + Figtree for text
-   LAYOUT title, price facts and book button over the full-bleed scene; bands for the trip, the boat, booking, FAQ, contact; phone stacks everything in one column */
-:root{color-scheme:dark;--bg:#0d2421;--deep:#081816;--ink:#f6efe1;--soft:#c9d6cf;--bulb:#ffe9b0;--red:#e2493b;--ice:#7fc4d4;--line:rgba(255,233,176,.18);--card:#123430}
+/* VOICE a local guy with a boat: plain talk, a hand-painted dock sign, a flyer pinned at the coffee shop
+   IDEA the departures board on the dock plus handwritten notes from Derick in the margins
+   PICTURE full-bleed night photo with a poster headline; the timetable of departures as the second big picture
+   COLOUR white paper, near-black ink, Christmas red for action, evergreen for the lake bands
+   TYPE Anton poster headlines, Inter text, Caveat for handwritten notes
+   LAYOUT photo hero, ticker of times, timetable left / price right, booking as a plain form, Q&A in two columns; one column on phones */
+:root{--paper:#ffffff;--ink:#141414;--grey:#5b5b57;--red:#d63a2f;--green:#173d32;--line:#141414;--soft:#eef2ee}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:18px}
-h3{font-size:24px;margin-bottom:6px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1;letter-spacing:.005em;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,76px);margin-bottom:22px}
+h3{font-size:28px;margin-bottom:8px}
 p{margin:0 0 14px}
-a{color:var(--bulb)}
+a{color:inherit}
+img{max-width:100%;display:block}
 .wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
-.deep{background:var(--deep)}
-.muted{color:var(--soft)}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,16px)}
+.hand{font-family:Caveat,cursive;font-size:26px;line-height:1.15;color:var(--red)}
 .nw{white-space:nowrap}
-.demo{background:var(--red);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:8px 16px}
-nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--deep) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .brand{font-family:"DM Serif Display",serif;font-size:23px;color:var(--bulb);text-decoration:none;margin-right:auto}
-nav a{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px}
-nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--red);color:#fff;font:800 17px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer}
-.btn:hover{background:#ef5a4b}
-.btn[disabled]{opacity:.45;cursor:not-allowed}
-nav .btn{min-height:44px;padding:0 18px;font-size:15px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--bulb);outline-offset:3px}
-.hero{position:relative;overflow:hidden;background:#06110f url("https://images.unsplash.com/photo-1764712737284-9a9d29373e0a?fm=jpg&q=70&w=2000&auto=format&fit=crop") center 60%/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,17,15,.92) 0%,rgba(6,17,15,.7) 45%,rgba(6,17,15,.25) 100%),linear-gradient(transparent 60%,#0d2421)}
-.hero .copy{padding-bottom:clamp(60px,9vw,140px)!important}
-.credit{position:absolute;right:12px;bottom:8px;z-index:2;font-size:13px;color:rgba(246,239,225,.7)}
-.credit a{color:inherit}
-.hero .copy{position:relative;z-index:2;padding:clamp(48px,8vw,120px) max(5vw,16px) 0;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 48px;align-items:end}
-.hero h1{font-size:clamp(46px,7vw,88px);color:var(--bulb);text-shadow:0 0 28px rgba(255,214,120,.35)}
-.hero .lede{font-size:clamp(18px,2vw,21px);max-width:34em;margin:18px 0 24px}
-.facts{display:grid;gap:0;border:1px solid var(--line);border-radius:18px;background:rgba(8,24,22,.6);overflow:hidden}
-.facts div{display:flex;justify-content:space-between;gap:16px;padding:13px 18px;border-bottom:1px solid var(--line)}
-.facts div:last-child{border-bottom:0}
-.facts b{font-weight:800;white-space:nowrap;color:var(--bulb)}
-.scene{display:block;width:100%;height:clamp(300px,40vw,500px);margin-top:-30px}
-.tw{animation:tw 3.2s ease-in-out infinite}
-@keyframes tw{50%{opacity:.35}}
-@media(prefers-reduced-motion:reduce){.tw{animation:none}html{scroll-behavior:auto}}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.step svg{width:56px;height:56px;margin-bottom:12px}
-.step p{color:var(--soft);margin:0}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.list{margin:0;padding:0;list-style:none;display:grid;gap:14px}
-.list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;color:var(--soft)}
-.list li b{color:var(--ink)}
-.dot{width:14px;height:14px;border-radius:50%;margin-top:6px;background:var(--bulb);box-shadow:0 0 12px var(--bulb)}
-.list li:nth-child(3n+2) .dot{background:var(--red);box-shadow:0 0 12px var(--red)}
-.list li:nth-child(3n) .dot{background:var(--ice);box-shadow:0 0 12px var(--ice)}
-.photo{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3;display:grid;place-items:center}
-.photo svg{width:100%;height:100%;display:block}
-.cap{font-size:14px;color:var(--soft);margin-top:10px}
-.todo{display:inline-block;padding:1px 10px;border-radius:999px;background:rgba(255,233,176,.12);color:var(--bulb);font-style:italic;font-size:15px}
-.book{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,3vw,40px);align-items:start}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}
-.panel h3{font-size:22px;margin:22px 0 12px}
-.panel h3:first-child{margin-top:0}
-.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
-.slot{min-height:48px;border-radius:12px;border:1px solid rgba(255,233,176,.35);background:#0a1d1a;color:var(--ink);font:700 16px Figtree,sans-serif;cursor:pointer;white-space:nowrap}
-.slot:hover{border-color:var(--bulb)}
-.slot[aria-pressed=true]{background:var(--bulb);color:#1d1a12;border-color:var(--bulb)}
-.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-label{display:grid;gap:6px;font-weight:600;font-size:15px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--red);color:#fff;font:700 17px Inter,sans-serif;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:12px max(5vw,16px);background:var(--paper);border-bottom:2px solid var(--ink)}
+nav .brand{font-family:Anton,sans-serif;font-size:24px;text-decoration:none;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+nav .call{font-weight:700}
+.hero{position:relative;min-height:min(88svh,820px);display:grid;align-items:end;color:#fff;background:#0b1413 url("https://images.unsplash.com/photo-1764712737284-9a9d29373e0a?fm=jpg&q=72&w=2200&auto=format&fit=crop") center 55%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.75))}
+.hero .in{position:relative;padding:0 max(5vw,16px) clamp(36px,6vw,72px);max-width:1240px;width:100%;margin:0 auto}
+.hero h1{font-size:clamp(56px,9vw,128px);max-width:12ch}
+.hero .row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;margin-top:26px}
+.hero p{font-size:clamp(18px,2vw,21px);max-width:30em;margin:20px 0 0}
+.hero .hand{color:#ffe3a6;font-size:28px;transform:rotate(-3deg)}
+.credit{position:absolute;right:12px;bottom:8px;font-size:13px;color:rgba(255,255,255,.75)}
+.ticker{overflow:hidden;background:var(--red);color:#fff;border-block:2px solid var(--ink)}
+.ticker div{display:flex;width:max-content;animation:run 40s linear infinite}
+.ticker span{font-family:Anton,sans-serif;font-size:26px;padding:10px 26px;white-space:nowrap}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+.deal{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:start}
+.board{border:2px solid var(--ink);background:var(--green);color:#fff;box-shadow:8px 8px 0 var(--ink)}
+.board header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 22px;border-bottom:2px solid rgba(255,255,255,.25)}
+.board header b{font-family:Anton,sans-serif;font-size:28px;font-weight:400}
+.board ol{list-style:none;margin:0;padding:6px 22px 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:22px}
+.board li{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.3);font-variant-numeric:tabular-nums}
+.board li b{font-family:Anton,sans-serif;font-size:30px;font-weight:400}
+.board li span{font-size:14px;color:#cfe3d8}
+.price{font-family:Anton,sans-serif;font-size:clamp(88px,11vw,150px);line-height:.9;margin:0;white-space:nowrap}
+.price small{font-size:.22em;margin-left:10px;white-space:nowrap}
+.facts{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--ink)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #d5d5d0}
+.facts b{white-space:nowrap}
+.pics{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,2vw,26px)}
+.pics figure{margin:0}
+.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink);background:var(--soft)}
+.pics .tall img{aspect-ratio:4/5}
+.pics figcaption{font-size:14px;color:var(--grey);margin-top:8px}
+.pics .stack{display:grid;gap:clamp(16px,2vw,26px);align-content:start}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start;margin-bottom:clamp(36px,5vw,64px)}
+.story p{font-size:19px}
+.green{background:var(--green);color:#fff}
+.green .btn{box-shadow:4px 4px 0 #000}
+.book{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,4vw,64px);align-items:start}
+.book h3{font-family:Inter,sans-serif;font-weight:700;font-size:17px;margin:26px 0 10px}
+.book h3:first-child{margin-top:0}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.slot{min-height:48px;border:2px solid #fff;background:transparent;color:#fff;font:700 16px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.slot:hover{background:rgba(255,255,255,.12)}
+.slot[aria-pressed=true]{background:#fff;color:var(--green)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
 .full{grid-column:1/-1}
-input,select{font:16px Figtree,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,233,176,.35);background:#0a1d1a;color:var(--ink);width:100%}
+input,select{font:16px Inter,sans-serif;min-height:50px;padding:10px 14px;border:2px solid #fff;border-radius:0;background:#0f2c24;color:#fff;width:100%}
 input[type=date]{color-scheme:dark}
-.ticket{position:sticky;top:90px;background:var(--bulb);color:#1d1a12;border-radius:20px;padding:26px 26px 22px}
-.ticket::before,.ticket::after{content:"";position:absolute;top:118px;width:28px;height:28px;border-radius:50%;background:var(--deep)}
-.ticket::before{left:-14px}.ticket::after{right:-14px}
-.ticket h3{color:#1d1a12;font-size:28px;margin:0}
-.ticket .sub{font-size:15px;margin:4px 0 0}
-.ticket dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:28px 0 18px;padding-top:18px;border-top:2px dashed rgba(29,26,18,.35)}
-.ticket dt{font-weight:800}
-.ticket dd{margin:0;text-align:right}
-.total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #1d1a12;padding-top:12px;margin-bottom:16px}
-.total b{font-family:"DM Serif Display",serif;font-size:40px;font-weight:400}
-.ticket .btn{width:100%}
-.ticket small{display:block;margin-top:12px;font-size:13px;line-height:1.45;color:#4a4231}
-.note{min-height:1.5em;margin:12px 0 0;font-weight:700;font-size:15px}
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;font-weight:800;font-size:18px;padding:14px 0;min-height:44px}
-details p{color:var(--soft)}
-.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
-.contact{display:grid;gap:10px;font-size:18px}
-footer{background:#06110f;color:var(--soft);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
-footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;color:var(--bulb)}
-.gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px}
-.gallery figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#173f43,#081816);aspect-ratio:4/3;position:relative}
-.gallery img{width:100%;height:100%;object-fit:cover;display:block}
-.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;font-size:14px;background:linear-gradient(transparent,rgba(6,17,15,.85))}
-.gallery figure.nolink img{display:none}
-@media(max-width:700px){.gallery{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:900px){.hero .copy,.book,.map,.split{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.ticket{position:static}}
-@media(max-width:600px){nav a:not(.brand):not(.btn){display:none}.fields{grid-template-columns:minmax(0,1fr)}.scene{margin-top:0}.slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.receipt{background:#fff;color:var(--ink);border:2px solid #000;box-shadow:8px 8px 0 #000;padding:24px}
+.receipt h3{font-family:Anton,sans-serif;font-weight:400;font-size:30px;margin:0 0 4px}
+.receipt dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:18px 0;padding-top:16px;border-top:2px dashed #bbb}
+.receipt dt{color:var(--grey)}
+.receipt dd{margin:0;text-align:right;font-weight:700}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:12px;margin-bottom:18px}
+.total b{font-family:Anton,sans-serif;font-weight:400;font-size:44px}
+.receipt .btn{width:100%}
+.receipt small{display:block;margin-top:14px;font-size:14px;line-height:1.45;color:var(--grey)}
+.note{min-height:1.4em;margin:12px 0 0;font-weight:700;font-size:15px;color:var(--red)}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,5vw,72px)}
+.qa h3{font-family:Inter,sans-serif;font-weight:700;font-size:19px;line-height:1.3}
+.qa p{color:var(--grey);margin:0}
+.find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.find .big{font-family:Anton,sans-serif;font-size:clamp(34px,4vw,48px);line-height:1.05;text-decoration:none;display:inline-block;border-bottom:4px solid var(--red)}
+footer{border-top:2px solid var(--ink);font-size:14px;color:var(--grey)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+@media(max-width:900px){.deal,.story,.book,.find{grid-template-columns:minmax(0,1fr)}.board ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){nav a:not(.brand):not(.call){display:none}.pics,.qa,.fields{grid-template-columns:minmax(0,1fr)}.board ol{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:14px}.board li b{font-size:24px}.slots{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{min-height:78svh}}
 </style>
 </head>
 <body>
-<div class="demo">Demo site for review. Booking and payment are not live yet.</div>
 <nav>
   <a class="brand" href="#top">Derick's Boat Tours</a>
-  <a href="#trip">The trip</a>
+  <a href="#times">Times &amp; price</a>
   <a href="#boat">The boat</a>
-  <a href="#faq">FAQ</a>
-  <a href="#find">Find us</a>
-  <a class="btn" href="#book">Book a boat</a>
+  <a href="#questions">Questions</a>
+  <a href="#book">Book</a>
+  <a class="call nw" href="tel:+15127448402">(512) 744-8402</a>
 </nav>
 
 <header class="hero" id="top">
-  <div class="copy">
-    <div>
-      <h1>Christmas lights on Lake Austin</h1>
-      <p class="lede">Take your group out on a brand-new Centurion boat to see the lakefront homes and docks glowing for the holidays. The boat is yours for the trip, leaving from near Mozart's Coffee.</p>
+  <div class="in">
+    <h1>Christmas lights on Lake Austin</h1>
+    <p>Bring up to 13 of your people. We push off from the dock by Mozart's and cruise past the houses that go all out for the holidays.</p>
+    <div class="row">
       <a class="btn" href="#book">Book your boat</a>
-    </div>
-    <div class="facts" aria-label="Tour at a glance">
-      <div><span>Price</span><b>$500 per group</b></div>
-      <div><span>Group size</span><b>Up to 13 people</b></div>
-      <div><span>Departures</span><b>Every 30 minutes</b></div>
-      <div><span>Evening hours</span><b>5:30 to 9:30 PM</b></div>
-      <div><span>Boarding</span><b>Near Mozart's Coffee</b></div>
+      <span class="hand">$500 for the whole boat, not per person</span>
     </div>
   </div>
-  <span class="credit">Photo: <a href="https://unsplash.com/photos/Y2Gp0PqG-ok">Ben Wicks / Unsplash</a></span>
+  <span class="credit">Photo: Ben Wicks / Unsplash</span>
 </header>
 
-<section class="band" id="trip">
-  <div class="wrap">
-    <h2>How the trip works</h2>
-    <div class="grid3">
-      <div class="step">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0d2421" stroke="#ffe9b0" stroke-opacity=".4"/><rect x="15" y="16" width="26" height="24" rx="3" fill="#ffe9b0"/><rect x="15" y="16" width="26" height="7" fill="#e2493b"/><path d="M21 30l4 4 9-9" stroke="#1d1a12" stroke-width="3" fill="none"/></svg>
-        <h3>Book your time</h3>
-        <p>Pick a night and a departure between 5:30 and 9:30 PM, then pay $500 on Venmo to hold the boat for your group.</p>
-      </div>
-      <div class="step">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0d2421" stroke="#ffe9b0" stroke-opacity=".4"/><path d="M12 32h30c-2 6-6 8-12 8H16z" fill="#f6efe1"/><path d="M22 32l3-14h10l3 14" stroke="#c9d6cf" stroke-width="2.5" fill="none"/><path d="M8 44c6-3 12 3 20 0s14-3 20 0" stroke="#7fc4d4" stroke-width="2.5" fill="none"/></svg>
-        <h3>Board near Mozart's</h3>
-        <p>Meet at the dock by Mozart's Coffee on Lake Austin Blvd about 10 minutes before your departure.</p>
-      </div>
-      <div class="step">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0d2421" stroke="#ffe9b0" stroke-opacity=".4"/><path d="M10 24c6 6 30 6 36 0" stroke="#2c4a45" stroke-width="2" fill="none"/><circle cx="14" cy="26" r="3.5" fill="#ffe9b0"/><circle cx="22" cy="29" r="3.5" fill="#e2493b"/><circle cx="30" cy="29.5" r="3.5" fill="#7fc4d4"/><circle cx="38" cy="28" r="3.5" fill="#7fd18a"/><circle cx="44" cy="25" r="3.5" fill="#ffe9b0"/></svg>
-        <h3>Cruise the lights</h3>
-        <p>Sit back with your people while the lakefront homes, trees and docks light up the water around you.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
 
-<section class="band deep" id="boat">
-  <div class="wrap split">
+<section class="band" id="times">
+  <div class="wrap deal">
     <div>
-      <h2>Your own new Centurion</h2>
-      <p>This isn't a crowded party barge. Each departure is a private trip on a brand-new Centurion with room for up to 13 guests, so it's just your family, friends or team on board.</p>
-      <ul class="list">
-        <li><span class="dot"></span><span><b>One price for the whole group.</b> $500 covers the boat for up to 13 people, whether you bring 4 or 13.</span></li>
-        <li><span class="dot"></span><span><b>Dress warm.</b> It gets chilly on the water after dark. Bring jackets, hats and a blanket.</span></li>
-        <li><span class="dot"></span><span><b>Bring your camera.</b> The lights reflecting on the lake make for the best holiday photos of the year.</span></li>
+      <h2>Leaving every half hour</h2>
+      <div class="board">
+        <header><b>Departures, PM</b><span>Dock by Mozart's</span></header>
+        <ol id="board"></ol>
+      </div>
+      <p class="hand" style="margin-top:22px">The later boats are full dark, which is when the lights look best.</p>
+    </div>
+    <div>
+      <p class="price">$500<small>per group</small></p>
+      <ul class="facts">
+        <li><span>Who's on board</span><b>Just your group</b></li>
+        <li><span>Group size</span><b>Up to 13 people</b></li>
+        <li><span>Boat</span><b>Brand-new Centurion</b></li>
+        <li><span>Hours</span><b class="nw">5:30 to 9:30 PM</b></li>
+        <li><span>Boarding</span><b>Next to Mozart's Coffee</b></li>
       </ul>
-    </div>
-    <div>
-      <div class="photo"><img src="https://images.unsplash.com/photo-1604947104624-e8682b14931c?fm=jpg&q=70&w=1400&auto=format&fit=crop" alt="A boat strung with holiday lights on the water at night" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-      <p class="cap">Holiday lights on the water. Photo: <a href="https://unsplash.com/photos/uL-UAb7SN7s">Razvan Mirel / Unsplash</a>. <span class="todo">Swap in a photo of Derick's Centurion</span></p>
+      <p style="margin-top:22px"><a class="btn" href="#book">Pick your time</a></p>
     </div>
   </div>
 </section>
 
-<section class="band" id="lake" aria-label="Lake Austin photos">
+<section class="band" id="boat" style="padding-top:0">
   <div class="wrap">
-    <h2>Your backyard is the lake</h2>
-    <div class="gallery">
-      <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/landscape-and-city-lake-austin-texas.jpg" alt="Lake Austin winding between the hills of West Austin" onerror="this.parentNode.classList.add('nolink')"><figcaption>Lake Austin</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/pennybacker-bridge-austin-texas.jpg" alt="Pennybacker Bridge over Lake Austin" onerror="this.parentNode.classList.add('nolink')"><figcaption>Pennybacker Bridge</figcaption></figure>
-      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1666969565832-b55bf42a900d?fm=jpg&q=70&w=1400&auto=format&fit=crop" alt="The Austin skyline at sunrise" onerror="this.parentNode.classList.add('nolink')"><figcaption>Austin, Texas</figcaption></figure>
+    <div class="story">
+      <h2>Not a party barge</h2>
+      <div>
+        <p>It's a new Centurion, it's yours for the trip, and nobody else is on it. Bring the family, the in-laws visiting for the week, or the whole office.</p>
+        <p class="hand">Dress warm. It's colder on the water than you'd think after dark.</p>
+      </div>
+    </div>
+    <div class="pics">
+      <figure class="tall"><img loading="lazy" src="https://images.unsplash.com/photo-1604947104624-e8682b14931c?fm=jpg&q=72&w=1400&auto=format&fit=crop" alt="A boat strung with holiday lights on the water at night"><figcaption>Holiday lights on the water. Photo: Razvan Mirel / Unsplash</figcaption></figure>
+      <div class="stack">
+        <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/landscape-and-city-lake-austin-texas.jpg" alt="Lake Austin winding between the hills of West Austin"><figcaption>Lake Austin. Photo: Good Free Photos (public domain)</figcaption></figure>
+        <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/pennybacker-bridge-austin-texas.jpg" alt="Pennybacker Bridge over Lake Austin"><figcaption>Pennybacker Bridge. Photo: Good Free Photos (public domain)</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="band" id="book">
+<section class="band green" id="book">
   <div class="wrap">
     <h2>Book your boat</h2>
-    <p class="muted">Choose a night and a departure time. Then pay $500 through Venmo to hold the boat for your group.</p>
     <div class="book">
-      <form class="panel" id="bookForm" novalidate>
-        <h3>1. Pick a night</h3>
+      <form id="bookForm" novalidate>
+        <h3>Pick a night</h3>
         <div class="fields"><label class="full">Date<input id="bDate" name="date" type="date" required></label></div>
-        <h3>2. Pick a departure</h3>
+        <h3>Pick a time</h3>
         <div class="slots" id="slots" role="group" aria-label="Departure times"></div>
-        <h3>3. Your group</h3>
+        <h3>Who's coming</h3>
         <div class="fields">
-          <label>Name<input id="bName" name="name" autocomplete="name" required></label>
+          <label>Your name<input id="bName" name="name" autocomplete="name" required></label>
           <label>Phone<input id="bPhone" name="phone" type="tel" autocomplete="tel" required></label>
           <label>Email<input id="bEmail" name="email" type="email" autocomplete="email" required></label>
-          <label>Guests<select id="bGuests" name="guests"></select></label>
+          <label>How many<select id="bGuests" name="guests"></select></label>
         </div>
       </form>
-      <aside class="ticket" aria-live="polite">
-        <h3>Boarding pass</h3>
-        <p class="sub">Lake Austin Christmas lights</p>
+      <aside class="receipt" aria-live="polite">
+        <h3>Your trip</h3>
+        <span>Christmas lights on Lake Austin</span>
         <dl>
           <dt>Night</dt><dd id="tDate">Pick a date</dd>
-          <dt>Departs</dt><dd id="tTime">Pick a time</dd>
+          <dt>Leaves at</dt><dd id="tTime">Pick a time</dd>
           <dt>Guests</dt><dd id="tGuests">2</dd>
-          <dt>Boards</dt><dd>Near Mozart's Coffee</dd>
+          <dt>Board at</dt><dd>Dock by Mozart's</dd>
         </dl>
-        <div class="total"><span>Private boat</span><b>$500</b></div>
+        <div class="total"><span>Whole boat</span><b>$500</b></div>
         <button class="btn" id="payBtn" type="button">Pay $500 with Venmo</button>
         <p class="note" id="bNote" role="status"></p>
-        <small>Questions or a big group? Call or text Derick at <span class="nw">(512) 744-8402</span>.<br>Payment goes through Venmo. Derick confirms your time by text once it comes in.</small>
+        <small>Venmo opens with your trip details filled in. Questions or a bigger group? Call or text Derick at <a class="nw" href="tel:+15127448402">(512) 744-8402</a>.</small>
       </aside>
     </div>
   </div>
 </section>
 
-<section class="band deep" id="faq">
-  <div class="wrap split">
-    <h2>Questions before you go</h2>
-    <div>
-      <details open><summary>Is the $500 per person or per group?</summary><p>Per group. $500 books the whole boat for your trip, for up to 13 people.</p></details>
-      <details><summary>How many people can come?</summary><p>Up to 13 guests per boat. For a bigger group, book two back-to-back departures.</p></details>
-      <details><summary>Where do we board?</summary><p>At the dock near Mozart's Coffee on Lake Austin Blvd. We'll send the exact meeting spot with your booking confirmation. Plan to arrive about 10 minutes early.</p></details>
-      <details><summary>What times can we go?</summary><p>Boats leave every 30 minutes from 5:30 to 9:30 PM. The later times are full dark, when the lights look their brightest.</p></details>
-      <details><summary>What if the weather is bad?</summary><p>If wind, rain or cold make the lake unsafe, we'll reach out to move your trip to another night. <span class="todo">Add refund policy</span></p></details>
-      <details><summary>Can we bring kids, food or drinks?</summary><p><span class="todo">Add policy for kids, food and drinks</span></p></details>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="find">
-  <div class="wrap map">
-    <div>
-      <h2>Find us by Mozart's</h2>
-      <p class="muted">Boats board on Lake Austin, next to Mozart's Coffee Roasters on Lake Austin Blvd in West Austin.</p>
-      <div class="contact">
-        <span><b>Call or text Derick</b> <a class="nw" href="tel:+15127448402">(512) 744-8402</a></span>
-        <span><b>Email</b> <span class="todo">Add booking email</span></span>
-        <a href="https://maps.google.com/?q=Mozart%27s+Coffee+Roasters+Austin+TX">Open in Google Maps</a>
-      </div>
-    </div>
-    <svg viewBox="0 0 520 300" role="img" aria-label="Simple sketch of Lake Austin with the boarding spot near Mozart's marked" style="width:100%;height:auto;border-radius:20px;background:#123430">
-      <path d="M-10 210 C80 180 140 230 220 196 C300 162 360 200 440 160 C480 140 510 150 530 140 L530 230 C470 240 430 220 360 250 C280 284 220 240 140 270 C80 290 30 270 -10 280Z" fill="#1f5a62"/>
-      <path d="M-10 214 C80 184 140 234 220 200 C300 166 360 204 440 164 C480 144 510 154 530 144" stroke="#7fc4d4" stroke-opacity=".6" fill="none" stroke-width="2"/>
-      <path d="M0 120 C120 110 220 140 330 110 C420 86 470 100 520 90" stroke="#c9d6cf" stroke-opacity=".5" stroke-width="6" fill="none"/>
-      <text x="40" y="104" fill="#c9d6cf" font-size="15" font-family="Figtree">Lake Austin Blvd</text>
-      <text x="300" y="262" fill="#f6efe1" font-size="15" font-family="Figtree">Lake Austin</text>
-      <circle cx="232" cy="192" r="26" fill="#e2493b" opacity=".25"/>
-      <circle cx="232" cy="192" r="10" fill="#e2493b" stroke="#fff" stroke-width="3"/>
-      <text x="232" y="160" fill="#ffe9b0" font-size="16" font-weight="800" font-family="Figtree" text-anchor="middle">Board here, by Mozart's</text>
-    </svg>
-  </div>
-</section>
-
-<footer class="band">
+<section class="band" id="questions">
   <div class="wrap">
-    <b>Derick's Boat Tours</b>
-    <span>Photos: Unsplash (Ben Wicks, Razvan Mirel, Justin Wallace) and Good Free Photos (public domain).</span>
-    <span>Christmas lights boat tours on Lake Austin, Austin, Texas · Call or text <a class="nw" href="tel:+15127448402">(512) 744-8402</a></span>
-    <a href="#book">Book a boat</a>
+    <h2>Good questions</h2>
+    <div class="qa">
+      <div><h3>Is it $500 each?</h3><p>No. $500 is for the whole boat, whether you bring 4 people or 13.</p></div>
+      <div><h3>We have more than 13.</h3><p>Book two back-to-back times, or call Derick and he'll help you work it out.</p></div>
+      <div><h3>Where exactly do we meet?</h3><p>At the dock next to Mozart's Coffee on Lake Austin Blvd. Get there about 10 minutes before your time.</p></div>
+      <div><h3>What time should we pick?</h3><p>Anything from 5:30 to 9:30 works. After about 6:00 it's fully dark and the lights really show.</p></div>
+      <div><h3>What if the weather's bad?</h3><p>If wind or rain makes the lake unsafe, Derick will reach out to move you to another night.</p></div>
+      <div><h3>What should we bring?</h3><p>Warm layers, a blanket, and your phone for pictures. The reflections on the water are the best part.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="find" style="background:var(--soft);border-top:2px solid var(--ink)">
+  <div class="wrap find">
+    <div>
+      <h2>Find the dock by Mozart's</h2>
+      <p>Mozart's Coffee Roasters, Lake Austin Blvd, West Austin. Look for Derick at the dock.</p>
+      <p><a href="https://maps.google.com/?q=Mozart%27s+Coffee+Roasters+Austin+TX">Open in Google Maps</a></p>
+    </div>
+    <div>
+      <p class="hand" style="color:var(--ink)">Call or text Derick</p>
+      <a class="big nw" href="tel:+15127448402">(512) 744-8402</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>Derick's Boat Tours, Lake Austin, Texas</span>
+    <span>Photos: Unsplash (Ben Wicks, Razvan Mirel) and Good Free Photos (public domain)</span>
   </div>
 </footer>
 
@@ -285,24 +249,14 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
 {
   const VENMO_USER='Derick-Zwerneman'; // Derick's Venmo username, without the @
   const PRICE=500,MAX=13;
-  let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-  if(document.getElementById('string')){
-  document.getElementById('stars').innerHTML=Array.from({length:60},()=>`<circle cx="${(rnd()*1440).toFixed(0)}" cy="${(rnd()*140).toFixed(0)}" r="${(rnd()*1.4+.4).toFixed(1)}" opacity="${(rnd()*.6+.2).toFixed(2)}"/>`).join('');
-  const cols=['#ffe9b0','#e2493b','#7fc4d4','#7fd18a'];
-  const homes=[[90,236,.9],[250,222,1],[420,212,.85],[1030,204,1],[1190,196,.9],[1350,190,1]];
-  const row=(x,y,w,s)=>Array.from({length:9},(_,i)=>`<circle class="tw" style="animation-delay:${(i*.37%3).toFixed(2)}s" cx="${(x-w/2+i*w/8).toFixed(1)}" cy="${(y+Math.sin(i*.8)*2).toFixed(1)}" r="${(3*s).toFixed(1)}" fill="${cols[(i+Math.round(x))%4]}"/>`).join('');
-  document.getElementById('homes').innerHTML=homes.map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})"><circle cy="-30" r="90" fill="url(#glow)"/><use href="#house"/></g>${row(x,y-44*s,84*s,s)}${row(x,y-2,84*s,s)}<rect x="${x-6}" y="${y}" width="12" height="${290-y}" fill="#0b1f1c"/><rect x="${x-40}" y="284" width="80" height="6" fill="#2a3b36"/>`).join('');
-  document.getElementById('refl').innerHTML=homes.map(([x,,s])=>Array.from({length:6},(_,i)=>`<rect x="${(x-30*s+rnd()*10).toFixed(0)}" y="${302+i*15}" width="${(60*s-i*6).toFixed(0)}" height="3" rx="1.5" fill="${cols[i%3]}" opacity="${(.8-i*.12).toFixed(2)}"/>`).join('')).join('');
-  const path=document.getElementById('string'),L=path.getTotalLength();
-  document.getElementById('bulbs').innerHTML=Array.from({length:24},(_,i)=>{const p=path.getPointAtLength(L*(i+.5)/24);return `<circle class="tw" style="animation-delay:${(i*.29%3).toFixed(2)}s" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5" fill="${cols[i%4]}"/>`}).join('');
-  }
-
-  const times=[];for(let m=17*60+30;m<=21*60+30;m+=30){const h=Math.floor(m/60),mm=m%60;times.push({v:`${h}:${String(mm).padStart(2,'0')}`,l:`${h-12}:${String(mm).padStart(2,'0')} PM`})}
+  const times=[];for(let m=17*60+30;m<=21*60+30;m+=30){const h=Math.floor(m/60),mm=String(m%60).padStart(2,'0');times.push({v:`${h}:${mm}`,l:`${h-12}:${mm} PM`,s:`${h-12}:${mm}`})}
+  document.getElementById('ticker').innerHTML=[...times,...times].map(t=>`<span>${t.l}</span>`).join('');
+  document.getElementById('board').innerHTML=times.map(t=>`<li><b>${t.s}</b></li>`).join('');
   const state={date:'',time:'',guests:2};
   const slots=document.getElementById('slots');
   slots.innerHTML=times.map(t=>`<button type="button" class="slot" data-v="${t.v}" aria-pressed="false">${t.l}</button>`).join('');
   const g=document.getElementById('bGuests');
-  g.innerHTML=Array.from({length:MAX},(_,i)=>`<option value="${i+1}"${i===1?' selected':''}>${i+1} ${i?'guests':'guest'}</option>`).join('');
+  g.innerHTML=Array.from({length:MAX},(_,i)=>`<option value="${i+1}"${i===1?' selected':''}>${i+1} ${i?'people':'person'}</option>`).join('');
   const d=document.getElementById('bDate'),pad=n=>String(n).padStart(2,'0'),now=new Date();
   d.min=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
   const fmtDate=s=>{const [y,m,dd]=s.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})};
@@ -318,11 +272,11 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
   document.getElementById('payBtn').addEventListener('click',()=>{
     const note=document.getElementById('bNote');
     const name=document.getElementById('bName').value.trim(),email=document.getElementById('bEmail').value.trim(),phone=document.getElementById('bPhone').value.trim();
-    const missing=[!state.date&&'a night',!state.time&&'a departure time',!name&&'your name',!phone&&'a phone number',!email.includes('@')&&'an email'].filter(Boolean);
+    const missing=[!state.date&&'a night',!state.time&&'a time',!name&&'your name',!phone&&'a phone number',!email.includes('@')&&'an email'].filter(Boolean);
     if(missing.length){note.textContent=`Please add ${missing.join(', ')}.`;return}
     const slot=times.find(t=>t.v===state.time).l;
     const memo=`Boat tour ${fmtDate(state.date)} ${slot}, ${state.guests} guests, ${name}, ${phone}`;
-    if(!VENMO_USER){note.textContent=`Demo: this would open Venmo to pay $${PRICE} for ${fmtDate(state.date)} at ${slot}. Derick's Venmo isn't added yet.`;return}
+    if(!VENMO_USER){note.textContent='Venmo is not set up yet.';return}
     note.textContent='Opening Venmo. Your boat is held once Derick confirms the payment.';
     window.location.href=`https://venmo.com/${encodeURIComponent(VENMO_USER)}?txn=pay&amount=${PRICE}&note=${encodeURIComponent(memo)}`;
   });
