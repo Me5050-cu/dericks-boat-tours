@@ -42,8 +42,12 @@ nav a:hover{color:var(--ink)}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
 nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--bulb);outline-offset:3px}
-.hero{position:relative;background:linear-gradient(#06110f,#0d2421 75%);overflow:hidden}
-.hero .copy{position:relative;z-index:2;padding:clamp(36px,6vw,76px) max(5vw,16px) 0;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 48px;align-items:end}
+.hero{position:relative;overflow:hidden;background:#06110f url("https://images.unsplash.com/photo-1764712737284-9a9d29373e0a?fm=jpg&q=70&w=2000&auto=format&fit=crop") center 60%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,17,15,.92) 0%,rgba(6,17,15,.7) 45%,rgba(6,17,15,.25) 100%),linear-gradient(transparent 60%,#0d2421)}
+.hero .copy{padding-bottom:clamp(60px,9vw,140px)!important}
+.credit{position:absolute;right:12px;bottom:8px;z-index:2;font-size:13px;color:rgba(246,239,225,.7)}
+.credit a{color:inherit}
+.hero .copy{position:relative;z-index:2;padding:clamp(48px,8vw,120px) max(5vw,16px) 0;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px 48px;align-items:end}
 .hero h1{font-size:clamp(46px,7vw,88px);color:var(--bulb);text-shadow:0 0 28px rgba(255,214,120,.35)}
 .hero .lede{font-size:clamp(18px,2vw,21px);max-width:34em;margin:18px 0 24px}
 .facts{display:grid;gap:0;border:1px solid var(--line);border-radius:18px;background:rgba(8,24,22,.6);overflow:hidden}
@@ -139,34 +143,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
       <div><span>Boarding</span><b>Near Mozart's Coffee</b></div>
     </div>
   </div>
-  <svg class="scene" viewBox="0 0 1440 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A wake boat strung with lights cruising past lit-up homes on Lake Austin at night">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06110f" stop-opacity="0"/><stop offset="1" stop-color="#173f43"/></linearGradient>
-      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3236"/><stop offset="1" stop-color="#081816"/></linearGradient>
-      <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd9d4"/></linearGradient>
-      <radialGradient id="glow"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
-      <g id="house"><rect x="-34" y="-46" width="68" height="46" fill="#163430"/><path d="M-42 -44 L0 -78 L42 -44Z" fill="#1d413c"/><path d="M0 -78 L42 -44 L30 -44 L0 -68Z" fill="#0f2623"/><rect x="-22" y="-34" width="14" height="14" fill="#ffd77a"/><rect x="8" y="-34" width="14" height="14" fill="#ffd77a"/></g>
-    </defs>
-    <rect width="1440" height="290" fill="url(#sky)"/>
-    <g id="stars" fill="#ffe9b0"></g>
-    <path d="M0 200 C160 140 300 160 420 130 C560 95 700 150 860 118 C1020 86 1160 140 1300 110 L1440 102 L1440 290 L0 290Z" fill="#11302c"/>
-    <path d="M0 240 C200 204 380 226 560 200 C760 172 940 218 1120 190 C1260 170 1360 190 1440 180 L1440 290 L0 290Z" fill="#0c2421"/>
-    <g id="homes"></g>
-    <rect y="286" width="1440" height="214" fill="url(#water)"/>
-    <g id="refl" opacity=".55"></g>
-    <g transform="translate(720 392)">
-      <path d="M-300 52 C-120 40 120 40 300 52" stroke="#7fc4d4" stroke-opacity=".35" stroke-width="3" fill="none"/>
-      <path d="M-250 -6 L170 -6 C215 -6 250 0 280 -14 L262 24 C240 44 200 48 150 48 L-236 48 C-246 48 -252 40 -252 30Z" fill="url(#hull)"/>
-      <path d="M-252 22 L272 4 L262 24 C240 44 200 48 150 48 L-236 48 C-246 48 -252 40 -252 30Z" fill="#163430"/>
-      <path d="M-246 14 L276 -4" stroke="#e2493b" stroke-width="5"/>
-      <path d="M-230 -6 L-230 -26 L120 -26 L150 -6Z" fill="#e8ecea"/>
-      <path d="M70 -26 L110 -54 L150 -54 L160 -26Z" fill="#7fc4d4" fill-opacity=".55" stroke="#e8ecea" stroke-width="3"/>
-      <path d="M-120 -26 L-96 -112 L20 -112 L40 -26" fill="none" stroke="#2b3d39" stroke-width="9" stroke-linejoin="round"/>
-      <path d="M-120 -26 L-96 -112 L20 -112 L40 -26" fill="none" stroke="#c9d6cf" stroke-width="3" stroke-linejoin="round"/>
-      <path id="string" d="M-246 -8 Q-190 -96 -96 -114 L20 -114 Q150 -90 276 -12" fill="none" stroke="#2c4a45" stroke-width="2"/>
-      <g id="bulbs"></g>
-    </g>
-  </svg>
+  <span class="credit">Photo: <a href="https://unsplash.com/photos/Y2Gp0PqG-ok">Ben Wicks / Unsplash</a></span>
 </header>
 
 <section class="band" id="trip">
@@ -204,10 +181,8 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
       </ul>
     </div>
     <div>
-      <div class="photo" aria-label="Photo spot for the Centurion boat">
-        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#0f3236"/><rect y="190" width="400" height="110" fill="#0a2224"/><g transform="translate(200 200) scale(.62)"><path d="M-250 -6 L170 -6 C215 -6 250 0 280 -14 L262 24 C240 44 200 48 150 48 L-236 48 C-246 48 -252 40 -252 30Z" fill="#f6efe1"/><path d="M-246 14 L276 -4" stroke="#e2493b" stroke-width="6"/><path d="M-120 -6 L-96 -112 L20 -112 L40 -6" fill="none" stroke="#c9d6cf" stroke-width="6"/></g></svg>
-      </div>
-      <p class="cap"><span class="todo">Swap in a real photo of Derick's Centurion</span></p>
+      <div class="photo"><img src="https://images.unsplash.com/photo-1604947104624-e8682b14931c?fm=jpg&q=70&w=1400&auto=format&fit=crop" alt="A boat strung with holiday lights on the water at night" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+      <p class="cap">Holiday lights on the water. Photo: <a href="https://unsplash.com/photos/uL-UAb7SN7s">Razvan Mirel / Unsplash</a>. <span class="todo">Swap in a photo of Derick's Centurion</span></p>
     </div>
   </div>
 </section>
@@ -218,7 +193,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
     <div class="gallery">
       <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/landscape-and-city-lake-austin-texas.jpg" alt="Lake Austin winding between the hills of West Austin" onerror="this.parentNode.classList.add('nolink')"><figcaption>Lake Austin</figcaption></figure>
       <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/pennybacker-bridge-austin-texas.jpg" alt="Pennybacker Bridge over Lake Austin" onerror="this.parentNode.classList.add('nolink')"><figcaption>Pennybacker Bridge</figcaption></figure>
-      <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/lake-and-landscape-and-austin-skyline-texas.jpg" alt="The Austin skyline seen across the water" onerror="this.parentNode.classList.add('nolink')"><figcaption>Austin from the water</figcaption></figure>
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1666969565832-b55bf42a900d?fm=jpg&q=70&w=1400&auto=format&fit=crop" alt="The Austin skyline at sunrise" onerror="this.parentNode.classList.add('nolink')"><figcaption>Austin, Texas</figcaption></figure>
     </div>
   </div>
 </section>
@@ -300,7 +275,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
 <footer class="band">
   <div class="wrap">
     <b>Derick's Boat Tours</b>
-    <span>Lake photos: public domain (CC0) via Good Free Photos.</span>
+    <span>Photos: Unsplash (Ben Wicks, Razvan Mirel, Justin Wallace) and Good Free Photos (public domain).</span>
     <span>Christmas lights boat tours on Lake Austin, Austin, Texas · Call or text <a class="nw" href="tel:+15127448402">(512) 744-8402</a></span>
     <a href="#book">Book a boat</a>
   </div>
@@ -311,6 +286,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
   const PAYMENT_LINK=''; // Paste the Stripe Payment Link or Square checkout URL here when it exists
   const PRICE=500,MAX=13;
   let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  if(document.getElementById('string')){
   document.getElementById('stars').innerHTML=Array.from({length:60},()=>`<circle cx="${(rnd()*1440).toFixed(0)}" cy="${(rnd()*140).toFixed(0)}" r="${(rnd()*1.4+.4).toFixed(1)}" opacity="${(rnd()*.6+.2).toFixed(2)}"/>`).join('');
   const cols=['#ffe9b0','#e2493b','#7fc4d4','#7fd18a'];
   const homes=[[90,236,.9],[250,222,1],[420,212,.85],[1030,204,1],[1190,196,.9],[1350,190,1]];
@@ -319,6 +295,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
   document.getElementById('refl').innerHTML=homes.map(([x,,s])=>Array.from({length:6},(_,i)=>`<rect x="${(x-30*s+rnd()*10).toFixed(0)}" y="${302+i*15}" width="${(60*s-i*6).toFixed(0)}" height="3" rx="1.5" fill="${cols[i%3]}" opacity="${(.8-i*.12).toFixed(2)}"/>`).join('')).join('');
   const path=document.getElementById('string'),L=path.getTotalLength();
   document.getElementById('bulbs').innerHTML=Array.from({length:24},(_,i)=>{const p=path.getPointAtLength(L*(i+.5)/24);return `<circle class="tw" style="animation-delay:${(i*.29%3).toFixed(2)}s" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5" fill="${cols[i%4]}"/>`}).join('');
+  }
 
   const times=[];for(let m=17*60+30;m<=21*60+30;m+=30){const h=Math.floor(m/60),mm=m%60;times.push({v:`${h}:${String(mm).padStart(2,'0')}`,l:`${h-12}:${String(mm).padStart(2,'0')} PM`})}
   const state={date:'',time:'',guests:2};
