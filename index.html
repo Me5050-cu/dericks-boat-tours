@@ -16,7 +16,7 @@
    COLOUR white paper, near-black ink, Christmas red for action, evergreen for the lake bands
    TYPE Anton poster headlines, Inter text, Caveat for handwritten notes
    LAYOUT photo hero, ticker of times, timetable left / price right, booking as a plain form, Q&A in two columns; one column on phones */
-:root{--paper:#ffffff;--ink:#141414;--grey:#5b5b57;--red:#d63a2f;--green:#173d32;--line:#141414;--soft:#eef2ee}
+:root{--paper:#faf7f0;--ink:#161512;--grey:#5d5a52;--red:#c8322a;--green:#123a2f;--bulb:#ffd25e;--ice:#cfe6ea;--line:#161512;--soft:#cfe6ea}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -47,13 +47,31 @@ nav .call{font-weight:700}
 .hero p{font-size:clamp(18px,2vw,21px);max-width:30em;margin:20px 0 0}
 .hero .hand{color:#ffe3a6;font-size:28px;transform:rotate(-3deg)}
 .credit{position:absolute;right:12px;bottom:8px;font-size:13px;color:rgba(255,255,255,.75)}
+.sticker{position:absolute;right:max(6vw,20px);top:clamp(24px,8vw,90px);width:clamp(120px,15vw,180px);aspect-ratio:1;border-radius:50%;background:var(--bulb);color:var(--ink);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);display:grid;place-content:center;text-align:center;transform:rotate(9deg)}
+.sticker b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.4vw,52px);line-height:.95}
+.sticker span{font-weight:700;font-size:clamp(12px,1.2vw,15px);line-height:1.2}
+mark{background:linear-gradient(transparent 55%,var(--bulb) 55%,var(--bulb) 92%,transparent 92%);color:inherit;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.green mark{background:linear-gradient(transparent 55%,rgba(255,210,94,.45) 55%,rgba(255,210,94,.45) 92%,transparent 92%)}
+.times-band{background:var(--ice);border-bottom:2px solid var(--ink)}
+.pics{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0;align-items:start;padding:10px 0 30px}
+.pics figure{margin:0;background:#fff;padding:12px 12px 10px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);position:relative}
+.pics figure::before{content:"";position:absolute;top:-14px;left:50%;width:90px;height:26px;margin-left:-45px;background:rgba(255,210,94,.85);transform:rotate(-4deg)}
+.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--ice)}
+.pics figcaption{font-family:Caveat,cursive;font-size:21px;color:var(--ink);margin-top:6px;line-height:1.1}
+.pics .p1{grid-column:1/7;grid-row:1/3;transform:rotate(-2deg);z-index:2}
+.pics .p1 img{aspect-ratio:4/5}
+.pics .p2{grid-column:7/12;grid-row:1;margin:30px 0 0 -20px;transform:rotate(2.5deg);z-index:1}
+.pics .p3{grid-column:8/13;grid-row:2;margin-top:20px;transform:rotate(-1.5deg);z-index:3}
+.qa-band{background:var(--bulb);border-block:2px solid var(--ink)}
+.qa-band .qa p{color:#3b352a}
+.qa>div{border-top:2px solid var(--ink);padding-top:14px}
 .ticker{overflow:hidden;background:var(--red);color:#fff;border-block:2px solid var(--ink)}
 .ticker div{display:flex;width:max-content;animation:run 40s linear infinite}
 .ticker span{font-family:Anton,sans-serif;font-size:26px;padding:10px 26px;white-space:nowrap}
 @keyframes run{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ticker div{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
 .deal{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:start}
-.board{border:2px solid var(--ink);background:var(--green);color:#fff;box-shadow:8px 8px 0 var(--ink)}
+.board{border:2px solid var(--ink);background:var(--green);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-.6deg)}
 .board header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 22px;border-bottom:2px solid rgba(255,255,255,.25)}
 .board header b{font-family:Anton,sans-serif;font-size:28px;font-weight:400}
 .board ol{list-style:none;margin:0;padding:6px 22px 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:22px}
@@ -65,12 +83,6 @@ nav .call{font-weight:700}
 .facts{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--ink)}
 .facts li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #d5d5d0}
 .facts b{white-space:nowrap}
-.pics{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,2vw,26px)}
-.pics figure{margin:0}
-.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink);background:var(--soft)}
-.pics .tall img{aspect-ratio:4/5}
-.pics figcaption{font-size:14px;color:var(--grey);margin-top:8px}
-.pics .stack{display:grid;gap:clamp(16px,2vw,26px);align-content:start}
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start;margin-bottom:clamp(36px,5vw,64px)}
 .story p{font-size:19px}
 .green{background:var(--green);color:#fff}
@@ -105,6 +117,7 @@ input[type=date]{color-scheme:dark}
 footer{border-top:2px solid var(--ink);font-size:14px;color:var(--grey)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
 @media(max-width:900px){.deal,.story,.book,.find{grid-template-columns:minmax(0,1fr)}.board ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.pics{grid-template-columns:minmax(0,1fr);gap:30px}.pics .p1,.pics .p2,.pics .p3{grid-column:auto;grid-row:auto;margin:0}.sticker{top:auto;bottom:clamp(150px,40vw,220px);right:16px}}
 @media(max-width:600px){nav a:not(.brand):not(.call){display:none}.pics,.qa,.fields{grid-template-columns:minmax(0,1fr)}.board ol{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:14px}.board li b{font-size:24px}.slots{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{min-height:78svh}}
 </style>
 </head>
@@ -127,12 +140,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-bet
       <span class="hand">$500 for the whole boat, not per person</span>
     </div>
   </div>
+  <div class="sticker" aria-hidden="true"><b>$500</b><span>whole boat<br>up to 13</span></div>
   <span class="credit">Photo: Ben Wicks / Unsplash</span>
 </header>
 
 <div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
 
-<section class="band" id="times">
+<section class="band times-band" id="times">
   <div class="wrap deal">
     <div>
       <h2>Leaving every half hour</h2>
@@ -143,7 +157,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-bet
       <p class="hand" style="margin-top:22px">The later boats are full dark, which is when the lights look best.</p>
     </div>
     <div>
-      <p class="price">$500<small>per group</small></p>
+      <p class="price"><mark>$500</mark><small>per group</small></p>
       <ul class="facts">
         <li><span>Who's on board</span><b>Just your group</b></li>
         <li><span>Group size</span><b>Up to 13 people</b></li>
@@ -156,21 +170,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="boat" style="padding-top:0">
+<section class="band" id="boat">
   <div class="wrap">
     <div class="story">
-      <h2>Not a party barge</h2>
+      <h2>Not a <mark>party barge</mark></h2>
       <div>
         <p>It's a new Centurion, it's yours for the trip, and nobody else is on it. Bring the family, the in-laws visiting for the week, or the whole office.</p>
         <p class="hand">Dress warm. It's colder on the water than you'd think after dark.</p>
       </div>
     </div>
     <div class="pics">
-      <figure class="tall"><img loading="lazy" src="https://images.unsplash.com/photo-1604947104624-e8682b14931c?fm=jpg&q=72&w=1400&auto=format&fit=crop" alt="A boat strung with holiday lights on the water at night"><figcaption>Holiday lights on the water. Photo: Razvan Mirel / Unsplash</figcaption></figure>
-      <div class="stack">
-        <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/landscape-and-city-lake-austin-texas.jpg" alt="Lake Austin winding between the hills of West Austin"><figcaption>Lake Austin. Photo: Good Free Photos (public domain)</figcaption></figure>
-        <figure><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/pennybacker-bridge-austin-texas.jpg" alt="Pennybacker Bridge over Lake Austin"><figcaption>Pennybacker Bridge. Photo: Good Free Photos (public domain)</figcaption></figure>
-      </div>
+      <figure class="p1"><img loading="lazy" src="https://images.unsplash.com/photo-1604947104624-e8682b14931c?fm=jpg&q=72&w=1400&auto=format&fit=crop" alt="A boat strung with holiday lights on the water at night"><figcaption>Lights on the water (Razvan Mirel / Unsplash)</figcaption></figure>
+      <figure class="p2"><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/landscape-and-city-lake-austin-texas.jpg" alt="Lake Austin winding between the hills of West Austin"><figcaption>Lake Austin (Good Free Photos)</figcaption></figure>
+      <figure class="p3"><img loading="lazy" src="https://www.goodfreephotos.com/albums/united-states/texas/austin/pennybacker-bridge-austin-texas.jpg" alt="Pennybacker Bridge over Lake Austin"><figcaption>Pennybacker Bridge (Good Free Photos)</figcaption></figure>
     </div>
   </div>
 </section>
@@ -210,7 +222,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="questions">
+<section class="band qa-band" id="questions">
   <div class="wrap">
     <h2>Good questions</h2>
     <div class="qa">
@@ -224,7 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-bet
   </div>
 </section>
 
-<section class="band" id="find" style="background:var(--soft);border-top:2px solid var(--ink)">
+<section class="band" id="find" style="background:var(--paper)">
   <div class="wrap find">
     <div>
       <h2>Find the dock by Mozart's</h2>
