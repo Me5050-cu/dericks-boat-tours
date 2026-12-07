@@ -153,7 +153,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
       <div class="step">
         <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0d2421" stroke="#ffe9b0" stroke-opacity=".4"/><rect x="15" y="16" width="26" height="24" rx="3" fill="#ffe9b0"/><rect x="15" y="16" width="26" height="7" fill="#e2493b"/><path d="M21 30l4 4 9-9" stroke="#1d1a12" stroke-width="3" fill="none"/></svg>
         <h3>Book your time</h3>
-        <p>Pick a night and a departure between 5:30 and 9:30 PM, then pay $500 to hold the boat for your group.</p>
+        <p>Pick a night and a departure between 5:30 and 9:30 PM, then pay $500 on Venmo to hold the boat for your group.</p>
       </div>
       <div class="step">
         <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0d2421" stroke="#ffe9b0" stroke-opacity=".4"/><path d="M12 32h30c-2 6-6 8-12 8H16z" fill="#f6efe1"/><path d="M22 32l3-14h10l3 14" stroke="#c9d6cf" stroke-width="2.5" fill="none"/><path d="M8 44c6-3 12 3 20 0s14-3 20 0" stroke="#7fc4d4" stroke-width="2.5" fill="none"/></svg>
@@ -201,7 +201,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
 <section class="band" id="book">
   <div class="wrap">
     <h2>Book your boat</h2>
-    <p class="muted">Choose a night and a departure time. You'll pay $500 on a secure checkout page to hold the boat for your group.</p>
+    <p class="muted">Choose a night and a departure time. Then pay $500 through Venmo to hold the boat for your group.</p>
     <div class="book">
       <form class="panel" id="bookForm" novalidate>
         <h3>1. Pick a night</h3>
@@ -226,9 +226,9 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
           <dt>Boards</dt><dd>Near Mozart's Coffee</dd>
         </dl>
         <div class="total"><span>Private boat</span><b>$500</b></div>
-        <button class="btn" id="payBtn" type="button">Continue to secure payment</button>
+        <button class="btn" id="payBtn" type="button">Pay $500 with Venmo</button>
         <p class="note" id="bNote" role="status"></p>
-        <small>Questions or a big group? Call or text Derick at <span class="nw">(512) 744-8402</span>.<br>Payment is handled on a secure checkout page. Card details are never entered on this site.</small>
+        <small>Questions or a big group? Call or text Derick at <span class="nw">(512) 744-8402</span>.<br>Payment goes through Venmo. Derick confirms your time by text once it comes in.</small>
       </aside>
     </div>
   </div>
@@ -283,7 +283,7 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
 
 <script>
 {
-  const PAYMENT_LINK=''; // Paste the Stripe Payment Link or Square checkout URL here when it exists
+  const VENMO_USER=''; // Derick's Venmo username, without the @
   const PRICE=500,MAX=13;
   let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
   if(document.getElementById('string')){
@@ -320,10 +320,11 @@ footer b{font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;col
     const name=document.getElementById('bName').value.trim(),email=document.getElementById('bEmail').value.trim(),phone=document.getElementById('bPhone').value.trim();
     const missing=[!state.date&&'a night',!state.time&&'a departure time',!name&&'your name',!phone&&'a phone number',!email.includes('@')&&'an email'].filter(Boolean);
     if(missing.length){note.textContent=`Please add ${missing.join(', ')}.`;return}
-    if(!PAYMENT_LINK){note.textContent=`Demo: this would open the $${PRICE} checkout for ${fmtDate(state.date)} at ${times.find(t=>t.v===state.time).l}. Payment isn't connected yet.`;return}
-    const url=new URL(PAYMENT_LINK);url.searchParams.set('prefilled_email',email);
-    url.searchParams.set('client_reference_id',`${state.date}_${state.time.replace(':','')}_${state.guests}`);
-    window.location.href=url.toString();
+    const slot=times.find(t=>t.v===state.time).l;
+    const memo=`Boat tour ${fmtDate(state.date)} ${slot}, ${state.guests} guests, ${name}, ${phone}`;
+    if(!VENMO_USER){note.textContent=`Demo: this would open Venmo to pay $${PRICE} for ${fmtDate(state.date)} at ${slot}. Derick's Venmo isn't added yet.`;return}
+    note.textContent='Opening Venmo. Your boat is held once Derick confirms the payment.';
+    window.location.href=`https://venmo.com/${encodeURIComponent(VENMO_USER)}?txn=pay&amount=${PRICE}&note=${encodeURIComponent(memo)}`;
   });
   render();
 }
