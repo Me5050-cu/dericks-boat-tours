@@ -1,2 +1,4 @@
+# Preview: kept out of search until launch. At launch, change to Allow: / and keep the sitemap line.
 User-agent: *
 Disallow: /
+Sitemap: https://me5050-cu.github.io/dericks-boat-tours/sitemap.xml

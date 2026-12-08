@@ -1,0 +1,11 @@
+# Derick's Boat Tours
+
+> Private Christmas lights boat tours on Lake Austin in Austin, Texas. One group per boat, up to 13 guests, $500 per group. Departures every 30 minutes from 5:30 to 9:30 pm from the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Book online and pay on Venmo. Call or text Derick at (512) 744-8402.
+
+## Pages
+- [Home](https://me5050-cu.github.io/dericks-boat-tours/): overview, departures, why a private boat
+- [The cruise](https://me5050-cu.github.io/dericks-boat-tours/tour.html): how the evening goes, route, the boat, what to bring
+- [Private groups](https://me5050-cu.github.io/dericks-boat-tours/private-groups.html): family nights, date nights, team outings, groups over 13
+- [Book a boat](https://me5050-cu.github.io/dericks-boat-tours/book.html): pick a date and time, pay $500 on Venmo
+- [FAQ & policies](https://me5050-cu.github.io/dericks-boat-tours/faq.html): price, payment, weather, boarding, what to wear
+- [Contact & directions](https://me5050-cu.github.io/dericks-boat-tours/contact.html): phone, boarding address, departure times
