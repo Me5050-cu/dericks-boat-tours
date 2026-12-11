@@ -66,7 +66,6 @@ def head(title, desc, path, ld=None, preload=None):
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Preview for Derick's Boat Tours: kept out of search until launch. -->
-<meta name="robots" content="noindex, nofollow">
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
@@ -576,7 +575,7 @@ write("404.html", head("Page not found | Derick's Boat Tours", "This page drifte
 # ---------------------------------------------------------------- site files
 pages = ["", "tour.html", "private-groups.html", "book.html", "faq.html", "contact.html"]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{BASE}{p}</loc><lastmod>2026-12-08</lastmod></url>\n" for p in pages) + "</urlset>\n")
-write("robots.txt", f"# Preview: kept out of search until launch. At launch, change to Allow: / and keep the sitemap line.\nUser-agent: *\nDisallow: /\nSitemap: {BASE}sitemap.xml\n")
+write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 write("llms.txt", f"""# Derick's Boat Tours
 
 > Private Christmas lights boat tours on Lake Austin in Austin, Texas. One group per boat, up to 13 guests, $500 per group. Departures every 30 minutes from 5:30 to 9:30 pm from the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Book online and pay on Venmo. Call or text Derick at {PHONE}.
