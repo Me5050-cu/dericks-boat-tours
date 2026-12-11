@@ -62,6 +62,8 @@ def head(title, desc, path, ld=None, preload=None):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Preview for Derick's Boat Tours: kept out of search until launch. -->
 <meta name="robots" content="noindex, nofollow">
@@ -86,8 +88,10 @@ def head(title, desc, path, ld=None, preload=None):
 <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 {pre}<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/compliance.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/compliance.js" defer></script>
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": graph}, separators=(",", ":"))}</script>
 </head>
 '''
@@ -98,7 +102,7 @@ def header(cur):
 
 <header class="site-header" data-header>
   <div class="wrap bar">
-    <a class="brand" href="./" aria-label="Derick's Boat Tours, home">
+    <a class="brand" href="./">
       <span class="brand-mark" aria-hidden="true">D</span>
       <span class="brand-name">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span>
     </a>
@@ -138,7 +142,7 @@ FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="./" aria-label="Derick's Boat Tours, home"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-name" style="color:#fff">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span></a>
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-name" style="color:#fff">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span></a>
         <p>Private Christmas lights cruises on Lake Austin, one group per boat, from the dock by Mozart's.</p>
       </div>
       <div>
@@ -146,7 +150,7 @@ FOOTER = f'''<footer class="site-footer">
         <ul>
           <li class="foot-line">{icon("pin")}<span>{ADDR[0]}<br>{ADDR[1]}<br>{ADDR[2]}</span></li>
           <li class="foot-line">{icon("clock")}<span>Every 30 min, 5:30 to 9:30 pm</span></li>
-          <li><a href="{MAPS}" rel="noopener">Get directions</a></li>
+          <li><a href="{MAPS}" rel="noopener noreferrer" target="_blank">Get directions</a></li>
         </ul>
       </div>
       <div>
@@ -170,6 +174,7 @@ FOOTER = f'''<footer class="site-footer">
     <div class="foot-legal">
       <span>© 2026 Derick's Boat Tours · Austin, Texas</span>
       <span>Photos on this preview are illustrations of the experience, not photos of Derick's boat or the actual route.</span>
+      <span class="legal-links"><a href="privacy.html">Privacy policy</a> · <a href="accessibility.html">Accessibility</a></span>
     </div>
   </div>
 </footer>
@@ -193,7 +198,7 @@ def page_hero(crumb, eyebrow, h1, lede, photo=None, alt=""):
 
 def board(dark=True):
     cells = "".join(f'<a href="book.html?t={v}" aria-label="Book the {l} pm boat"><b>{l}</b><span>Book {icon("arrow","i i-sm")}</span></a>' for v, l in TIMES)
-    return f'<div class="board" role="list" aria-label="Departure times, pm">{cells}</div>'
+    return f'<div class="board" role="group" aria-label="Departure times, pm">{cells}</div>'
 
 ROUTE_SVG = '''<svg viewBox="0 0 1200 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <rect width="1200" height="450" fill="#0C2230"/>
@@ -437,11 +442,8 @@ write("book.html", head("Book a Boat | Derick's Boat Tours",
         <div class="fields"><label class="field full">Date<input id="bDate" name="date" type="date" required></label></div>
         <h2>2. Pick a time</h2>
         <div class="slots" id="slots" role="group" aria-label="Departure times"></div>
-        <h2>3. Who's coming</h2>
+        <h2>3. How many are coming</h2>
         <div class="fields">
-          <label class="field">Your name<input id="bName" name="name" autocomplete="name" required></label>
-          <label class="field">Phone<input id="bPhone" name="phone" type="tel" autocomplete="tel" required></label>
-          <label class="field">Email<input id="bEmail" name="email" type="email" autocomplete="email" required></label>
           <label class="field">Guests<select id="bGuests" name="guests"></select></label>
         </div>
       </form>
@@ -456,7 +458,7 @@ write("book.html", head("Book a Boat | Derick's Boat Tours",
         <div class="total"><span>Whole boat</span><b>$500</b></div>
         <button class="btn btn-primary" id="payBtn" type="button">Pay $500 with Venmo</button>
         <p class="form-note" id="bNote" role="status"></p>
-        <small>Venmo opens with your trip details filled in. Your time is held once Derick confirms the payment. Questions? Call or text <a class="nw" href="tel:{TEL}">{PHONE}</a>.</small>
+        <small>Venmo opens with the night, time and group size filled in, and nothing else. Venmo payments can be public, so switch this one to Private. Then text Derick at <a class="nw" href="sms:{TEL}">{PHONE}</a> so he can confirm your time and send the boarding spot. By texting, you agree to get replies about your trip only, never marketing. Msg &amp; data rates may apply.</small>
       </aside>
     </div>
   </section>
@@ -490,7 +492,7 @@ FAQ = [
   ("Are kids welcome?", 'Yes, with an adult. Life jackets are on board for every guest. <span class="confirm">Confirm kids\' life jacket sizes</span>'),
  ]),
  ("On the day", [
-  ("Where do we board?", "At the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Derick will text you the exact spot after you book."),
+  ("Where do we board?", "At the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Text Derick after you book and he'll send you the exact spot."),
   ("Where do we park?", '<span class="confirm">Add parking details</span>'),
   ("What should we wear?", "Dress warmer than you think. It's colder on the water at night, so bring jackets, hats and a blanket."),
   ("What if the weather turns?", "Safety comes first. If conditions aren't safe, Derick will contact you to pick another night."),
@@ -532,7 +534,7 @@ write("contact.html", head("Contact & Directions | Derick's Boat Tours",
         <p class="lede">Derick answers his own phone. Text is great for quick questions.</p>
         <p class="eyebrow" style="margin-top:40px">Where to board</p>
         <address>{ADDR[0]}<br>{ADDR[1]}<br>{ADDR[2]}</address>
-        <p style="margin-top:20px"><a class="btn btn-outline" href="{MAPS}" rel="noopener">{icon("pin")} Get directions</a></p>
+        <p style="margin-top:20px"><a class="btn btn-outline" href="{MAPS}" rel="noopener noreferrer" target="_blank">{icon("pin")} Get directions</a></p>
         <p class="eyebrow" style="margin-top:40px">Departures</p>
         <table class="hours">
           <tr><th>Every evening</th><td>5:30 to 9:30 pm</td></tr>

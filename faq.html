@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Preview for Derick's Boat Tours: kept out of search until launch. -->
 <meta name="robots" content="noindex, nofollow">
@@ -26,16 +28,18 @@
 <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/compliance.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="assets/js/site.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://me5050-cu.github.io/dericks-boat-tours/#business","name":"Derick's Boat Tours","url":"https://me5050-cu.github.io/dericks-boat-tours/","telephone":"+1-512-744-8402","image":"https://me5050-cu.github.io/dericks-boat-tours/assets/img/share/home.jpg","description":"Private Christmas lights boat tours on Lake Austin for groups of up to 13, leaving from the dock by Mozart's Coffee Roasters.","priceRange":"$500 per group","address":{"@type":"PostalAddress","streetAddress":"3825 Lake Austin Blvd","addressLocality":"Austin","addressRegion":"TX","postalCode":"78703","addressCountry":"US"},"areaServed":"Austin, Texas"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the $500 per person?","acceptedAnswer":{"@type":"Answer","text":"No. $500 books the whole boat for your group, whether that's 2 people or 13."}},{"@type":"Question","name":"How do I pay?","acceptedAnswer":{"@type":"Answer","text":"On Venmo, to @Derick-Zwerneman. The booking page opens Venmo with $500 and your trip details filled in."}},{"@type":"Question","name":"What if we have more than 13 people?","acceptedAnswer":{"@type":"Answer","text":"Book two back-to-back departures, or call Derick at (512) 744-8402 to plan it together."}},{"@type":"Question","name":"Which time is best?","acceptedAnswer":{"@type":"Answer","text":"It's dark by about 6:00 in December, so any boat from 6:00 on shows the lights at their brightest. The 5:30 boat catches the last of dusk."}},{"@type":"Question","name":"Where do we board?","acceptedAnswer":{"@type":"Answer","text":"At the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Derick will text you the exact spot after you book."}},{"@type":"Question","name":"What should we wear?","acceptedAnswer":{"@type":"Answer","text":"Dress warmer than you think. It's colder on the water at night, so bring jackets, hats and a blanket."}},{"@type":"Question","name":"What if the weather turns?","acceptedAnswer":{"@type":"Answer","text":"Safety comes first. If conditions aren't safe, Derick will contact you to pick another night."}}]}]}</script>
+<script src="assets/compliance.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://me5050-cu.github.io/dericks-boat-tours/#business","name":"Derick's Boat Tours","url":"https://me5050-cu.github.io/dericks-boat-tours/","telephone":"+1-512-744-8402","image":"https://me5050-cu.github.io/dericks-boat-tours/assets/img/share/home.jpg","description":"Private Christmas lights boat tours on Lake Austin for groups of up to 13, leaving from the dock by Mozart's Coffee Roasters.","priceRange":"$500 per group","address":{"@type":"PostalAddress","streetAddress":"3825 Lake Austin Blvd","addressLocality":"Austin","addressRegion":"TX","postalCode":"78703","addressCountry":"US"},"areaServed":"Austin, Texas"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the $500 per person?","acceptedAnswer":{"@type":"Answer","text":"No. $500 books the whole boat for your group, whether that's 2 people or 13."}},{"@type":"Question","name":"How do I pay?","acceptedAnswer":{"@type":"Answer","text":"On Venmo, to @Derick-Zwerneman. The booking page opens Venmo with $500 and your trip details filled in."}},{"@type":"Question","name":"What if we have more than 13 people?","acceptedAnswer":{"@type":"Answer","text":"Book two back-to-back departures, or call Derick at (512) 744-8402 to plan it together."}},{"@type":"Question","name":"Which time is best?","acceptedAnswer":{"@type":"Answer","text":"It's dark by about 6:00 in December, so any boat from 6:00 on shows the lights at their brightest. The 5:30 boat catches the last of dusk."}},{"@type":"Question","name":"Where do we board?","acceptedAnswer":{"@type":"Answer","text":"At the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Text Derick after you book and he'll send you the exact spot."}},{"@type":"Question","name":"What should we wear?","acceptedAnswer":{"@type":"Answer","text":"Dress warmer than you think. It's colder on the water at night, so bring jackets, hats and a blanket."}},{"@type":"Question","name":"What if the weather turns?","acceptedAnswer":{"@type":"Answer","text":"Safety comes first. If conditions aren't safe, Derick will contact you to pick another night."}}]}]}</script>
 </head>
 <body class="page-inner">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header" data-header>
   <div class="wrap bar">
-    <a class="brand" href="./" aria-label="Derick's Boat Tours, home">
+    <a class="brand" href="./">
       <span class="brand-mark" aria-hidden="true">D</span>
       <span class="brand-name">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span>
     </a>
@@ -79,7 +83,7 @@
       <div>
 <div class="faq-group" data-reveal><h2>Booking &amp; price</h2><details><summary>Is the $500 per person?</summary><p>No. $500 books the whole boat for your group, whether that's 2 people or 13.</p></details><details><summary>How do I pay?</summary><p>On Venmo, to @Derick-Zwerneman. The booking page opens Venmo with $500 and your trip details filled in.</p></details><details><summary>What if we have more than 13 people?</summary><p>Book two back-to-back departures, or call Derick at (512) 744-8402 to plan it together.</p></details><details><summary>What's the cancellation policy?</summary><p><span class="confirm">Add cancellation and refund policy</span></p></details></div>
 <div class="faq-group" data-reveal><h2>The cruise</h2><details><summary>How long is the cruise?</summary><p><span class="confirm">Add trip length</span></p></details><details><summary>Which time is best?</summary><p>It's dark by about 6:00 in December, so any boat from 6:00 on shows the lights at their brightest. The 5:30 boat catches the last of dusk.</p></details><details><summary>Can we see Mozart's Festival of Lights?</summary><p>Mozart's light show runs nightly from November 21 to January 3, with shows starting at 6 pm, right by the dock. <span class="confirm">Confirm what's visible from the boat</span></p></details><details><summary>Can we bring food or drinks?</summary><p><span class="confirm">Add food and drink policy</span></p></details><details><summary>Are kids welcome?</summary><p>Yes, with an adult. Life jackets are on board for every guest. <span class="confirm">Confirm kids' life jacket sizes</span></p></details></div>
-<div class="faq-group" data-reveal><h2>On the day</h2><details><summary>Where do we board?</summary><p>At the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Derick will text you the exact spot after you book.</p></details><details><summary>Where do we park?</summary><p><span class="confirm">Add parking details</span></p></details><details><summary>What should we wear?</summary><p>Dress warmer than you think. It's colder on the water at night, so bring jackets, hats and a blanket.</p></details><details><summary>What if the weather turns?</summary><p>Safety comes first. If conditions aren't safe, Derick will contact you to pick another night.</p></details></div>
+<div class="faq-group" data-reveal><h2>On the day</h2><details><summary>Where do we board?</summary><p>At the dock by Mozart's Coffee Roasters, 3825 Lake Austin Blvd. Text Derick after you book and he'll send you the exact spot.</p></details><details><summary>Where do we park?</summary><p><span class="confirm">Add parking details</span></p></details><details><summary>What should we wear?</summary><p>Dress warmer than you think. It's colder on the water at night, so bring jackets, hats and a blanket.</p></details><details><summary>What if the weather turns?</summary><p>Safety comes first. If conditions aren't safe, Derick will contact you to pick another night.</p></details></div>
       </div>
     </div>
   </section>
@@ -101,7 +105,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="./" aria-label="Derick's Boat Tours, home"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-name" style="color:#fff">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span></a>
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-name" style="color:#fff">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span></a>
         <p>Private Christmas lights cruises on Lake Austin, one group per boat, from the dock by Mozart's.</p>
       </div>
       <div>
@@ -109,7 +113,7 @@
         <ul>
           <li class="foot-line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Mozart's Coffee Roasters<br>3825 Lake Austin Blvd<br>Austin, TX 78703</span></li>
           <li class="foot-line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Every 30 min, 5:30 to 9:30 pm</span></li>
-          <li><a href="https://maps.google.com/?q=Mozart%27s+Coffee+Roasters+3825+Lake+Austin+Blvd+Austin+TX" rel="noopener">Get directions</a></li>
+          <li><a href="https://maps.google.com/?q=Mozart%27s+Coffee+Roasters+3825+Lake+Austin+Blvd+Austin+TX" rel="noopener noreferrer" target="_blank">Get directions</a></li>
         </ul>
       </div>
       <div>
@@ -133,6 +137,7 @@
     <div class="foot-legal">
       <span>© 2026 Derick's Boat Tours · Austin, Texas</span>
       <span>Photos on this preview are illustrations of the experience, not photos of Derick's boat or the actual route.</span>
+      <span class="legal-links"><a href="privacy.html">Privacy policy</a> · <a href="accessibility.html">Accessibility</a></span>
     </div>
   </div>
 </footer>

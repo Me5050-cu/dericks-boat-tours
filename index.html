@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Preview for Derick's Boat Tours: kept out of search until launch. -->
 <meta name="robots" content="noindex, nofollow">
@@ -27,8 +29,10 @@
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/photos/lake-lights-1600.webp" imagesrcset="assets/img/photos/lake-lights-480.webp 480w, assets/img/photos/lake-lights-800.webp 800w, assets/img/photos/lake-lights-1200.webp 1200w, assets/img/photos/lake-lights-1600.webp 1600w" imagesizes="100vw">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/compliance.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/compliance.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://me5050-cu.github.io/dericks-boat-tours/#business","name":"Derick's Boat Tours","url":"https://me5050-cu.github.io/dericks-boat-tours/","telephone":"+1-512-744-8402","image":"https://me5050-cu.github.io/dericks-boat-tours/assets/img/share/home.jpg","description":"Private Christmas lights boat tours on Lake Austin for groups of up to 13, leaving from the dock by Mozart's Coffee Roasters.","priceRange":"$500 per group","address":{"@type":"PostalAddress","streetAddress":"3825 Lake Austin Blvd","addressLocality":"Austin","addressRegion":"TX","postalCode":"78703","addressCountry":"US"},"areaServed":"Austin, Texas"},{"@type":"TouristTrip","@id":"https://me5050-cu.github.io/dericks-boat-tours/tour.html#trip","name":"Christmas lights boat tour on Lake Austin","description":"A private evening cruise past lakefront homes lit for the holidays. One group per boat, up to 13 guests.","provider":{"@id":"https://me5050-cu.github.io/dericks-boat-tours/#business"},"touristType":"Families, couples and groups","offers":{"@type":"Offer","price":"500","priceCurrency":"USD","description":"Whole boat, up to 13 guests","url":"https://me5050-cu.github.io/dericks-boat-tours/book.html"}}]}</script>
 </head>
 <body class="page-home">
@@ -36,7 +40,7 @@
 
 <header class="site-header" data-header>
   <div class="wrap bar">
-    <a class="brand" href="./" aria-label="Derick's Boat Tours, home">
+    <a class="brand" href="./">
       <span class="brand-mark" aria-hidden="true">D</span>
       <span class="brand-name">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span>
     </a>
@@ -118,7 +122,7 @@
         <p style="margin-top:18px">Pick a time to start booking. Later boats leave in full dark, when the lights look their best.</p>
         <p style="margin-top:26px"><a class="btn btn-light" href="book.html">See all dates <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
       </div>
-      <div data-reveal><div class="board" role="list" aria-label="Departure times, pm"><a href="book.html?t=17:30" aria-label="Book the 5:30 pm boat"><b>5:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=18:00" aria-label="Book the 6:00 pm boat"><b>6:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=18:30" aria-label="Book the 6:30 pm boat"><b>6:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=19:00" aria-label="Book the 7:00 pm boat"><b>7:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=19:30" aria-label="Book the 7:30 pm boat"><b>7:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=20:00" aria-label="Book the 8:00 pm boat"><b>8:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=20:30" aria-label="Book the 8:30 pm boat"><b>8:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=21:00" aria-label="Book the 9:00 pm boat"><b>9:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=21:30" aria-label="Book the 9:30 pm boat"><b>9:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><p class="board-note">All times pm. Leaving from the dock by Mozart's.</p></div>
+      <div data-reveal><div class="board" role="group" aria-label="Departure times, pm"><a href="book.html?t=17:30" aria-label="Book the 5:30 pm boat"><b>5:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=18:00" aria-label="Book the 6:00 pm boat"><b>6:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=18:30" aria-label="Book the 6:30 pm boat"><b>6:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=19:00" aria-label="Book the 7:00 pm boat"><b>7:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=19:30" aria-label="Book the 7:30 pm boat"><b>7:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=20:00" aria-label="Book the 8:00 pm boat"><b>8:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=20:30" aria-label="Book the 8:30 pm boat"><b>8:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=21:00" aria-label="Book the 9:00 pm boat"><b>9:00</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="book.html?t=21:30" aria-label="Book the 9:30 pm boat"><b>9:30</b><span>Book <svg class="i i-sm i-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><p class="board-note">All times pm. Leaving from the dock by Mozart's.</p></div>
     </div>
   </section>
 
@@ -158,7 +162,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="./" aria-label="Derick's Boat Tours, home"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-name" style="color:#fff">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span></a>
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-name" style="color:#fff">Derick's Boat Tours<small>Lake Austin · Austin, TX</small></span></a>
         <p>Private Christmas lights cruises on Lake Austin, one group per boat, from the dock by Mozart's.</p>
       </div>
       <div>
@@ -166,7 +170,7 @@
         <ul>
           <li class="foot-line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Mozart's Coffee Roasters<br>3825 Lake Austin Blvd<br>Austin, TX 78703</span></li>
           <li class="foot-line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Every 30 min, 5:30 to 9:30 pm</span></li>
-          <li><a href="https://maps.google.com/?q=Mozart%27s+Coffee+Roasters+3825+Lake+Austin+Blvd+Austin+TX" rel="noopener">Get directions</a></li>
+          <li><a href="https://maps.google.com/?q=Mozart%27s+Coffee+Roasters+3825+Lake+Austin+Blvd+Austin+TX" rel="noopener noreferrer" target="_blank">Get directions</a></li>
         </ul>
       </div>
       <div>
@@ -190,6 +194,7 @@
     <div class="foot-legal">
       <span>© 2026 Derick's Boat Tours · Austin, Texas</span>
       <span>Photos on this preview are illustrations of the experience, not photos of Derick's boat or the actual route.</span>
+      <span class="legal-links"><a href="privacy.html">Privacy policy</a> · <a href="accessibility.html">Accessibility</a></span>
     </div>
   </div>
 </footer>

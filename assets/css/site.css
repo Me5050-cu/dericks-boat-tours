@@ -262,7 +262,8 @@ address { font-style: normal; font-size: 1.15rem; line-height: 1.55; color: var(
 .cta-band { background: var(--red); color: var(--white); padding: clamp(44px, 6vw, 72px) 0; }
 .cta-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; }
 .cta-band h2 { color: var(--white); font-size: clamp(2rem, 4vw, 3rem); }
-.cta-band p { margin: 8px 0 0; color: rgba(255,255,255,.88); }
+.cta-band p { margin: 8px 0 0; color: #fff; }
+.why-body .eyebrow { color: var(--bulb); }
 .cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
 .cta-phone { display: inline-flex; align-items: center; gap: 10px; font: 700 1.6rem/1 var(--ff-display); letter-spacing: -.03em; text-decoration: none; }
 .cta-band .btn-light { color: var(--red); }

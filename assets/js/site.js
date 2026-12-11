@@ -95,11 +95,11 @@
   g.addEventListener('change', () => { state.guests = Number(g.value); render(); });
   $('#payBtn').addEventListener('click', () => {
     const note = $('#bNote');
-    const name = $('#bName').value.trim(), email = $('#bEmail').value.trim(), phone = $('#bPhone').value.trim();
-    const missing = [!state.date && 'a night', !state.time && 'a time', !name && 'your name', !phone && 'a phone number', !email.includes('@') && 'an email'].filter(Boolean);
-    if (missing.length) { note.textContent = `Please add ${missing.join(', ')}.`; return; }
-    const memo = `Boat tour ${fmtDate(state.date)} ${label(state.time)}, ${state.guests} guests, ${name}, ${phone}`;
-    note.textContent = 'Opening Venmo. Your boat is held once Derick confirms the payment.';
+    const missing = [!state.date && 'a night', !state.time && 'a time'].filter(Boolean);
+    if (missing.length) { note.textContent = `Please pick ${missing.join(' and ')}.`; return; }
+    // Only trip details go in the Venmo note: Venmo payments can be public, so no names or phone numbers.
+    const memo = `Boat tour ${fmtDate(state.date)} ${label(state.time)}, ${state.guests} guests`;
+    note.textContent = 'Opening Venmo. Set the payment to Private, then text Derick to confirm your time.';
     location.href = `https://venmo.com/${encodeURIComponent(VENMO_USER)}?txn=pay&amount=${PRICE}&note=${encodeURIComponent(memo)}`;
   });
   render();
